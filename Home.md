@@ -8,31 +8,16 @@ $$
 
 $$
 \begin{align*}
-I^2 &=
+I &= \int\limits_{-\infty}^{\infty}e^{-ax^2}~dx
+\\[2em]
+I^2 &= 
 \int\limits_{-\infty}^{\infty}
+e^{-a~x^2}~dx\cdot
 \int\limits_{-\infty}^{\infty}
-e^{-a(x^2+y^2)}~dx~dy
-= 
-\int\limits_{0}^{2\pi}
-\int\limits_{0}^{\infty}
-e^{-a~r^2}~r~dr~d\phi
+e^{-a~y^2}~dy
+= \int\limits_{-\infty}^{\infty}
+\int\limits_{-\infty}^{\infty}
+e^{-a(x^2+y^2)}\,dx\,dy 
 \\[2em]
-&=
-\int\limits_{0}^{2\pi}~d\phi
-\cdot
-\int\limits_{0}^{\infty}
-e^{-a~r^2}~r~dr
-= 2\pi\cdot\int\limits_{0}^{\infty}
-r~e^{-a~r^2}~dr
-=\frac{\pi}{a}~ \int\limits^{0}_{\infty}
-\underbrace{(-2~a~r~
-e^{-a~r^2})}_{f'(r)}~dr
-\\[2em]
-&= \frac{\pi}{a} ~ 
-\big[e^{-a~r^2}\big]^0_\infty
-= \frac{\pi}{a}~
-\\[2em]
-\Rightarrow~
-I &= \bigg(\frac{\pi}{a}\bigg)^{1/2}
 \end{align*}
 $$
