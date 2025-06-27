@@ -9,7 +9,7 @@ $$
 $$
 \begin{align*}
 I &= \int\limits_{-\infty}^{\infty}e^{-ax^2}~dx
-\\[2em]
+\\\[2em]
 I^2 &= 
 \int\limits_{-\infty}^{\infty}
 e^{-a~x^2}~dx\cdot
